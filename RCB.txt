@@ -1,0 +1,25 @@
+1. Rajat Patidar(Captain), Batter, 36.00
+2. Devdatt Padikkal, Batter, 36.00
+3. Virat Kohli, Batsman, 39.00
+4. Phil Salt, WK-Batter, 37.00
+5. Jitesh Sharma, WK-Batter, 35.00
+6. Jordan Cox, WK-batter, 35.00
+7. Krunal Pandya, All Rounder, 34.00
+8. Swapnil Singh, All Rounder, 34.00
+9. Tim David, All Rounder, 37.00
+10. Romario Shepherd, All Rounder, 34.00
+11. Jacob Bethell, All Rounder, 37.00
+12. Venkatesh Iyer, All Rounder, 33.00
+13. Satvik Deswal, All Rounder, 32.00
+14. Mangesh Yadav, All Rounder, 32.00
+15. Vicky Ostwal, All Rounder, 31.00
+16. Vihaan Malhotra, All Rounder, 30.00
+17. Kanishk Chouhan, All Rounder, 30.00
+18. Josh Hazlewood, Bowler, 8.00
+19. Rasikh Dar, Bowler, 7.00
+20. Suyash Sharma, Bowler, 7.00
+21. Bhuvaneshwar Kumar, Bowler, 8.50
+22. Nuwan Thushara, Bowler, 7.00
+23. Abhinandan Singh, Bowler, 7.00
+24. Jacob Duffy, Bowler, 8.00
+
